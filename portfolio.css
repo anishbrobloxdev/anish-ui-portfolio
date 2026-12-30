@@ -531,6 +531,7 @@ figure { margin: 0; }
 .home-intro h1 em,
 .page-intro h1 em,
 .contact-page h1 em { color: var(--accent); font-style: normal; }
+.home-intro h1 { max-width: 16ch; font-size: clamp(48px, 4.6vw, 70px); }
 .home-intro .hero-summary {
   max-width: 520px;
   margin: 28px 0 0;
